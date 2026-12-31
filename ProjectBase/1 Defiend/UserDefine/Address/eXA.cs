@@ -1,0 +1,21 @@
+﻿namespace IO.UserDefine.Address
+{
+    internal enum eXA
+    {
+         LS_PICKER_VAC,
+         CAP_TRAY_PICKER_VAC,
+         TRANSFER_LOWER_PICKER_VAC,
+         TRANSFER_UPPER_PICKER_VAC,
+
+        TURNER_LEFT_CELL_VAC,
+        TURNER_LEFT_FPCB_VAC,
+        TURNER_RIGHT_CELL_VAC,
+        TURNER_RIGHT_FPCB_VAC,
+
+        MOVING_TABLE_LEF_CELLT_VAC,
+        MOVING_TABLE_LEFT_FPCB_VAC,
+        MOVING_TABLE_RIGHT_CELL_VAC,
+        MOVING_TABLE_RIGHT_FPCB_VAC,
+
+    }
+}

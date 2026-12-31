@@ -1,0 +1,494 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="12.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{94941A4F-68BA-4814-9F4A-0BDF9D55B20C}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>Drv.Control</RootNamespace>
+    <AssemblyName>Drv.Control</AssemblyName>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <TargetFrameworkProfile />
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>..\..\bin\debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>..\..\bin\release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <PlatformTarget>x86</PlatformTarget>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Debug|x86'">
+    <PlatformTarget>x86</PlatformTarget>
+    <OutputPath>..\..\bin\debug\</OutputPath>
+    <DefineConstants>TRACE;DEBUG</DefineConstants>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Release|x86'">
+    <PlatformTarget>x86</PlatformTarget>
+    <OutputPath>..\..\bin\release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <Optimize>true</Optimize>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="ICSharpCode.TextEditor, Version=3.2.1.6466, Culture=neutral, PublicKeyToken=4d61825e8dd49f1a, processorArchitecture=MSIL">
+      <HintPath>..\..\packages\ICSharpCode.TextEditor.3.2.1.6466\lib\Net20\ICSharpCode.TextEditor.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Design" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="cControlTheme.cs" />
+    <Compile Include="1 Input Forms\cFrmSetComPort.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="1 Input Forms\cFrmSetComPort.Designer.cs">
+      <DependentUpon>cFrmSetComPort.cs</DependentUpon>
+    </Compile>
+    <Compile Include="1 Input Forms\cFrmSetIPAddress.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="1 Input Forms\cFrmSetIPAddress.Designer.cs">
+      <DependentUpon>cFrmSetIPAddress.cs</DependentUpon>
+    </Compile>
+    <Compile Include="1 Input Forms\cFrmSetStringPath.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="1 Input Forms\cFrmSetStringPath.Designer.cs">
+      <DependentUpon>cFrmSetStringPath.cs</DependentUpon>
+    </Compile>
+    <Compile Include="1 Input Forms\cFrmSetNumberCustomSelectList.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="1 Input Forms\cFrmSetNumberCustomSelectList.Designer.cs">
+      <DependentUpon>cFrmSetNumberCustomSelectList.cs</DependentUpon>
+    </Compile>
+    <Compile Include="1 Input Forms\cFrmSetNumber.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="1 Input Forms\cFrmSetNumber.Designer.cs">
+      <DependentUpon>cFrmSetNumber.cs</DependentUpon>
+    </Compile>
+    <Compile Include="1 Input Forms\cFrmSetString.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="1 Input Forms\cFrmSetString.Designer.cs">
+      <DependentUpon>cFrmSetString.cs</DependentUpon>
+    </Compile>
+    <Compile Include="1 Input Forms\cFrmSetBool.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="1 Input Forms\cFrmSetBool.Designer.cs">
+      <DependentUpon>cFrmSetBool.cs</DependentUpon>
+    </Compile>
+    <Compile Include="1 Input Forms\cFrmSettingFormBase.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="1 Input Forms\cFrmSettingFormBase.designer.cs">
+      <DependentUpon>cFrmSettingFormBase.cs</DependentUpon>
+    </Compile>
+    <Compile Include="2 PopupFroms\cPopupPingTest.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="2 PopupFroms\cPopupPingTest.designer.cs">
+      <DependentUpon>cPopupPingTest.cs</DependentUpon>
+    </Compile>
+    <Compile Include="3 DownloadControls\ControlTreeView\cNodeControl.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="3 DownloadControls\ControlTreeView\cTreeNode.cs" />
+    <Compile Include="3 DownloadControls\ControlTreeView\cTreeNodeCollection.cs" />
+    <Compile Include="3 DownloadControls\ControlTreeView\cCtrControlTreeView.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="3 DownloadControls\ControlTreeView\ctrControlTreeView.DragDrop.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="3 DownloadControls\ControlTreeView\_Defined\cDragNodeEventArgs.cs" />
+    <Compile Include="3 DownloadControls\ControlTreeView\_Defined\cTreeViewEventArgs.cs" />
+    <Compile Include="3 DownloadControls\ControlTreeView\_Defined\eTreeViewDragAndDropMode.cs" />
+    <Compile Include="3 DownloadControls\ControlTreeView\_Defined\eTreeViewDrawStyle.cs" />
+    <Compile Include="3 DownloadControls\ControlTreeView\_Defined\eTreeViewSelectionMode.cs" />
+    <Compile Include="3 DownloadControls\ControlTreeView\_Defined\INodeContainer.cs" />
+    <Compile Include="3 DownloadControls\ControlTreeView\_Defined\INodeControl.cs" />
+    <Compile Include="3 DownloadControls\ControlTreeView\_Defined\sTreeViewPlusMinus.cs" />
+    <Compile Include="3 DownloadControls\ToggleSwitch\Renders\cToggleSwitchAndroidRenderer.cs" />
+    <Compile Include="3 DownloadControls\ToggleSwitch\Renders\cToggleSwitchBrushedMetalRenderer.cs" />
+    <Compile Include="3 DownloadControls\ToggleSwitch\Renders\cToggleSwitchCarbonRenderer.cs" />
+    <Compile Include="3 DownloadControls\ToggleSwitch\Renders\cToggleSwitchFancyRenderer.cs" />
+    <Compile Include="3 DownloadControls\ToggleSwitch\Renders\cToggleSwitchIOS5Renderer.cs" />
+    <Compile Include="3 DownloadControls\ToggleSwitch\Renders\cToggleSwitchIphoneRenderer.cs" />
+    <Compile Include="3 DownloadControls\ToggleSwitch\Renders\cToggleSwitchMetroRenderer.cs" />
+    <Compile Include="3 DownloadControls\ToggleSwitch\Renders\cToggleSwitchModernRenderer.cs" />
+    <Compile Include="3 DownloadControls\ToggleSwitch\Renders\cToggleSwitchOSXRenderer.cs" />
+    <Compile Include="3 DownloadControls\ToggleSwitch\Renders\cToggleSwitchPlainAndSimpleRenderer.cs" />
+    <Compile Include="3 DownloadControls\ToggleSwitch\Renders\cToggleSwitchRendererBase.cs" />
+    <Compile Include="3 DownloadControls\ToggleSwitch\cGraphicsExtensionMethods.cs" />
+    <Compile Include="3 DownloadControls\ToggleSwitch\cImageHelper.cs" />
+    <Compile Include="3 DownloadControls\ToggleSwitch\cBeforeRenderingEventArgs.cs" />
+    <Compile Include="3 DownloadControls\ToggleSwitch\cCtrSwitch.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="9 UserControls\cCtrLabelRotateText.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="9 UserControls\cCtrRoundedPanel.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="9 UserControls\cCtrTableLayoutPanel.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="9 UserControls\cCtrDoubleBufferLabel.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="9 UserControls\cCtrMoveAnimation.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="9 UserControls\cCtrTreeView.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="9 UserControls\cCtrUserSetParameter.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="9 UserControls\cCtrUserSetParameter.designer.cs">
+      <DependentUpon>cCtrUserSetParameter.cs</DependentUpon>
+    </Compile>
+    <Compile Include="9 UserControls\cCtrValueButton.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="cDialogHelper.cs" />
+    <Compile Include="IconTint.cs" />
+    <Compile Include="9 UserControls\cCtrRoundedTabControl.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="9 UserControls\Common.cs" />
+    <Compile Include="9 UserControls\cCtrDoubleBufferPanel.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="9 UserControls\cCtrShadowLabel.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="9 UserControls\cCtrEffectGroupBox.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="9 UserControls\cCtrEffectGroupBox.Designer.cs">
+      <DependentUpon>cCtrEffectGroupBox.cs</DependentUpon>
+    </Compile>
+    <Compile Include="9 UserControls\cCtrWatchLabel.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="2 PopupFroms\cPopupControl.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="2 PopupFroms\cPopupControl.designer.cs">
+      <DependentUpon>cPopupControl.cs</DependentUpon>
+    </Compile>
+    <Compile Include="9 UserControls\cCtrCalendar.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="9 UserControls\cCtrCalendar.designer.cs">
+      <DependentUpon>cCtrCalendar.cs</DependentUpon>
+    </Compile>
+    <Compile Include="9 UserControls\FlowChartPanel\cFlowChartPanel.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="9 UserControls\FlowChartPanel\cFlowChartPanel.Designer.cs">
+      <DependentUpon>cFlowChartPanel.cs</DependentUpon>
+    </Compile>
+    <Compile Include="9 UserControls\FlowChartPanel\cFlowItem.cs" />
+    <Compile Include="9 UserControls\FlowChartPanel\cFlowItemCollection.cs" />
+    <Compile Include="9 UserControls\FlowChartPanel\cWListBox.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="9 UserControls\ExpanderPanel\cChangedEventArgs.cs" />
+    <Compile Include="9 UserControls\ExpanderPanel\cExpanderItemCollection.cs" />
+    <Compile Include="9 UserControls\ExpanderPanel\ChangedEventHandler.cs" />
+    <Compile Include="9 UserControls\ExpanderPanel\cItemConverter.cs" />
+    <Compile Include="9 UserControls\ExpanderPanel\cCtrExpanderItem.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="9 UserControls\ExpanderPanel\cCtrExpanderPanel.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="9 UserControls\ExpanderPanel\cCustomCollectionEditor.cs" />
+    <Compile Include="9 UserControls\ExpanderPanel\eChangeType.cs" />
+    <Compile Include="2 PopupFroms\cPopupEfectMessage.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="2 PopupFroms\cPopupEfectMessage.designer.cs">
+      <DependentUpon>cPopupEfectMessage.cs</DependentUpon>
+    </Compile>
+    <Compile Include="2 PopupFroms\cPopupListSet.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="2 PopupFroms\cPopupListSet.Designer.cs">
+      <DependentUpon>cPopupListSet.cs</DependentUpon>
+    </Compile>
+    <Compile Include="2 PopupFroms\cPopupSelectEnum.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="2 PopupFroms\cPopupSelectEnum.designer.cs">
+      <DependentUpon>cPopupSelectEnum.cs</DependentUpon>
+    </Compile>
+    <Compile Include="9 UserControls\FlowChartPanel\cSaveFunctionData.cs" />
+    <Compile Include="9 UserControls\FlowChartPanel\sSaveItemData.cs" />
+    <Compile Include="9 UserControls\FlowChartPanel\_Defiend\eArrowDir.cs" />
+    <Compile Include="9 UserControls\FlowChartPanel\_Defiend\eItemType.cs" />
+    <Compile Include="9 UserControls\FlowChartPanel\__Item\cFunction.cs" />
+    <Compile Include="9 UserControls\FlowChartPanel\__Item\cInSignalDataItem.cs" />
+    <Compile Include="9 UserControls\FlowChartPanel\__Item\cOutSignalDataItem.cs" />
+    <Compile Include="9 UserControls\FlowChartPanel\__Item\cWait.cs" />
+    <Compile Include="9 UserControls\TextToFlow\cCodeToFlow.cs" />
+    <Compile Include="9 UserControls\TextToFlow\cCtrCodeToFlow.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="9 UserControls\TextToFlow\cCtrCodeToFlow.designer.cs">
+      <DependentUpon>cCtrCodeToFlow.cs</DependentUpon>
+    </Compile>
+    <Compile Include="9 UserControls\TextToFlow\Nodes\cCtrNodeBase.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="9 UserControls\TextToFlow\Nodes\cCtrNodeBase.designer.cs">
+      <DependentUpon>cCtrNodeBase.cs</DependentUpon>
+    </Compile>
+    <Compile Include="9 UserControls\TextToFlow\Nodes\cCtrNodeElseIF.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="9 UserControls\TextToFlow\Nodes\cCtrNodeElseIF.designer.cs">
+      <DependentUpon>cCtrNodeElseIF.cs</DependentUpon>
+    </Compile>
+    <Compile Include="9 UserControls\TextToFlow\Nodes\cCtrNodeIF.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="9 UserControls\TextToFlow\Nodes\cCtrNodeIF.designer.cs">
+      <DependentUpon>cCtrNodeIF.cs</DependentUpon>
+    </Compile>
+    <Compile Include="9 UserControls\TextToFlow\Nodes\cCtrNodeStart.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="9 UserControls\TextToFlow\Nodes\cCtrNodeStart.designer.cs">
+      <DependentUpon>cCtrNodeStart.cs</DependentUpon>
+    </Compile>
+    <Compile Include="9 UserControls\TextToFlow\Nodes\cCtrNodeText.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="9 UserControls\TextToFlow\Nodes\cCtrNodeText.designer.cs">
+      <DependentUpon>cCtrNodeText.cs</DependentUpon>
+    </Compile>
+    <Compile Include="cControlUtill.cs" />
+    <Compile Include="cCtrInputNumber.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="cCtrInputNumber.Designer.cs">
+      <DependentUpon>cCtrInputNumber.cs</DependentUpon>
+    </Compile>
+    <Compile Include="cVersion.cs" />
+    <Compile Include="GlobalSuppressions.cs" />
+    <Compile Include="sNumber.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="9 UserControls\cCtrEffectLabel.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="9 UserControls\cCtrEffectLabel.Designer.cs">
+      <DependentUpon>cCtrEffectLabel.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <Compile Include="9 UserControls\cCtrShapeButton.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="9 UserControls\cCtrShapeButton.Designer.cs">
+      <DependentUpon>cCtrShapeButton.cs</DependentUpon>
+    </Compile>
+    <Compile Include="9 UserControls\cCtrEffectPanel.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="9 UserControls\cCtrEffectPanel.Designer.cs">
+      <DependentUpon>cCtrEffectPanel.cs</DependentUpon>
+    </Compile>
+    <Compile Include="9 UserControls\cCtrImageDisplay.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="9 UserControls\cCtrImageDisplay.designer.cs">
+      <DependentUpon>cCtrImageDisplay.cs</DependentUpon>
+    </Compile>
+    <Compile Include="9 UserControls\cCtrNumUpAndDown.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="9 UserControls\cCtrNumUpAndDown.designer.cs">
+      <DependentUpon>cCtrNumUpAndDown.cs</DependentUpon>
+    </Compile>
+    <Compile Include="9 UserControls\cCtrDateTime.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="9 UserControls\cCtrDateTime.designer.cs">
+      <DependentUpon>cCtrDateTime.cs</DependentUpon>
+    </Compile>
+    <Compile Include="9 UserControls\cCtrOffset.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="9 UserControls\cCtrOffset.designer.cs">
+      <DependentUpon>cCtrOffset.cs</DependentUpon>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="1 Input Forms\cFrmSetComPort.resx">
+      <DependentUpon>cFrmSetComPort.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="1 Input Forms\cFrmSetIPAddress.resx">
+      <DependentUpon>cFrmSetIPAddress.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="1 Input Forms\cFrmSetStringPath.resx">
+      <DependentUpon>cFrmSetStringPath.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="1 Input Forms\cFrmSetNumberCustomSelectList.resx">
+      <DependentUpon>cFrmSetNumberCustomSelectList.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="1 Input Forms\cFrmSetNumber.resx">
+      <DependentUpon>cFrmSetNumber.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="1 Input Forms\cFrmSetString.resx">
+      <DependentUpon>cFrmSetString.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="1 Input Forms\cFrmSetBool.resx">
+      <DependentUpon>cFrmSetBool.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="1 Input Forms\cFrmSettingFormBase.resx">
+      <DependentUpon>cFrmSettingFormBase.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="2 PopupFroms\cPopupPingTest.resx">
+      <DependentUpon>cPopupPingTest.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="3 DownloadControls\ControlTreeView\cNodeControl.resx">
+      <DependentUpon>cNodeControl.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="9 UserControls\cCtrTableLayoutPanel.resx">
+      <DependentUpon>cCtrTableLayoutPanel.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="9 UserControls\cCtrDoubleBufferLabel.resx">
+      <DependentUpon>cCtrDoubleBufferLabel.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="9 UserControls\cCtrDoubleBufferPanel.resx">
+      <DependentUpon>cCtrDoubleBufferPanel.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="9 UserControls\cCtrUserSetParameter.resx">
+      <DependentUpon>cCtrUserSetParameter.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="2 PopupFroms\cPopupEfectMessage.resx">
+      <DependentUpon>cPopupEfectMessage.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="2 PopupFroms\cPopupListSet.resx">
+      <DependentUpon>cPopupListSet.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="2 PopupFroms\cPopupSelectEnum.resx">
+      <DependentUpon>cPopupSelectEnum.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="2 PopupFroms\cPopupControl.resx">
+      <DependentUpon>cPopupControl.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="9 UserControls\cCtrCalendar.resx">
+      <DependentUpon>cCtrCalendar.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="9 UserControls\FlowChartPanel\cFlowChartPanel.resx">
+      <DependentUpon>cFlowChartPanel.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="9 UserControls\TextToFlow\cCtrCodeToFlow.resx">
+      <DependentUpon>cCtrCodeToFlow.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="9 UserControls\TextToFlow\Nodes\cCtrNodeElseIF.resx">
+      <DependentUpon>cCtrNodeElseIF.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="9 UserControls\TextToFlow\Nodes\cCtrNodeIF.resx">
+      <DependentUpon>cCtrNodeIF.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="9 UserControls\TextToFlow\Nodes\cCtrNodeStart.resx">
+      <DependentUpon>cCtrNodeStart.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="cCtrInputNumber.resx">
+      <DependentUpon>cCtrInputNumber.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="9 UserControls\cCtrImageDisplay.resx">
+      <DependentUpon>cCtrImageDisplay.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="9 UserControls\cCtrNumUpAndDown.resx">
+      <DependentUpon>cCtrNumUpAndDown.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="9 UserControls\cCtrDateTime.resx">
+      <DependentUpon>cCtrDateTime.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="9 UserControls\cCtrOffset.resx">
+      <DependentUpon>cCtrOffset.cs</DependentUpon>
+    </EmbeddedResource>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="packages.config" />
+    <None Include="Resources\Down copy1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Arraw1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\clean_15.png" />
+    <Content Include="Resources\minus.bmp" />
+    <Content Include="Resources\plus.bmp" />
+    <None Include="Resources\_Red15.png" />
+    <None Include="Resources\_Green15.png" />
+    <None Include="Resources\_Gray15.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="2 PopupFroms\cPopupMsgBox.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="2 PopupFroms\cPopupMsgBox.designer.cs">
+      <DependentUpon>cPopupMsgBox.cs</DependentUpon>
+    </Compile>
+    <EmbeddedResource Include="2 PopupFroms\cPopupMsgBox.resx">
+      <DependentUpon>cPopupMsgBox.cs</DependentUpon>
+    </EmbeddedResource>
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\Drv.Log\Drv.Log.csproj">
+      <Project>{64101CC5-2332-4FAB-8959-C6F0927ACA89}</Project>
+      <Name>Drv.Log</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>

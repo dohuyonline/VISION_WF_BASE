@@ -1,0 +1,956 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="12.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="..\packages\EntityFramework.6.4.4\build\EntityFramework.props" Condition="Exists('..\packages\EntityFramework.6.4.4\build\EntityFramework.props')" />
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{3AA79081-3270-4390-A2DE-08678E0529F0}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <ForceDesignerDPIUnaware>true</ForceDesignerDPIUnaware>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>VisionBase</RootNamespace>
+    <AssemblyName>VisionBase</AssemblyName>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <GenerateBindingRedirectsOutputType>true</GenerateBindingRedirectsOutputType>
+    <FileAlignment>512</FileAlignment>
+    <TargetFrameworkProfile />
+    <IsWebBootstrapper>false</IsWebBootstrapper>
+    <NuGetPackageImportStamp>
+    </NuGetPackageImportStamp>
+    <PublishUrl>게시\</PublishUrl>
+    <Install>true</Install>
+    <InstallFrom>Disk</InstallFrom>
+    <UpdateEnabled>false</UpdateEnabled>
+    <UpdateMode>Foreground</UpdateMode>
+    <UpdateInterval>7</UpdateInterval>
+    <UpdateIntervalUnits>Days</UpdateIntervalUnits>
+    <UpdatePeriodically>false</UpdatePeriodically>
+    <UpdateRequired>false</UpdateRequired>
+    <MapFileExtensions>true</MapFileExtensions>
+    <ApplicationRevision>0</ApplicationRevision>
+    <ApplicationVersion>1.0.0.%2a</ApplicationVersion>
+    <UseApplicationTrust>false</UseApplicationTrust>
+    <BootstrapperEnabled>true</BootstrapperEnabled>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>x64</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>..\..\..\Run\VisionBase\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <Prefer32Bit>false</Prefer32Bit>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>x86</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>..\..\Run\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ApplicationIcon>ETS_INCARRIER.ico</ApplicationIcon>
+  </PropertyGroup>
+  <PropertyGroup />
+  <ItemGroup>
+    <Reference Include="Cognex.VisionPro, Version=59.2.0.0, Culture=neutral, PublicKeyToken=ef0f902af9dee505, processorArchitecture=AMD64">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>C:\Program Files\Cognex\VisionPro\ReferencedAssemblies\Cognex.VisionPro.dll</HintPath>
+    </Reference>
+    <Reference Include="Cognex.VisionPro.Core, Version=59.2.0.0, Culture=neutral, PublicKeyToken=ef0f902af9dee505, processorArchitecture=AMD64">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>C:\Program Files\Cognex\VisionPro\ReferencedAssemblies\Cognex.VisionPro.Core.dll</HintPath>
+    </Reference>
+    <Reference Include="Cognex.VisionPro.ToolGroup, Version=59.2.0.0, Culture=neutral, PublicKeyToken=ef0f902af9dee505, processorArchitecture=AMD64">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>C:\Program Files\Cognex\VisionPro\ReferencedAssemblies\Cognex.VisionPro.ToolGroup.dll</HintPath>
+    </Reference>
+    <Reference Include="MathNet.Numerics, Version=5.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <HintPath>..\packages\MathNet.Numerics.5.0.0\lib\net48\MathNet.Numerics.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Bcl.AsyncInterfaces">
+      <HintPath>..\packages\Microsoft.Bcl.AsyncInterfaces.10.0.3\lib\net462\Microsoft.Bcl.AsyncInterfaces.dll</HintPath>
+      <Private>true</Private>
+    </Reference>
+    <Reference Include="System">
+      <HintPath>C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.8\System.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Buffers, Version=4.0.5.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Buffers.4.6.1\lib\net462\System.Buffers.dll</HintPath>
+    </Reference>
+    <Reference Include="System.ComponentModel.DataAnnotations" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.IO.Compression.FileSystem" />
+    <Reference Include="System.IO.Pipelines">
+      <HintPath>..\packages\System.IO.Pipelines.10.0.3\lib\net462\System.IO.Pipelines.dll</HintPath>
+      <Private>true</Private>
+    </Reference>
+    <Reference Include="System.Management" />
+    <Reference Include="System.Memory, Version=4.0.5.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Memory.4.6.3\lib\net462\System.Memory.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Numerics" />
+    <Reference Include="System.Numerics.Vectors, Version=4.1.6.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Numerics.Vectors.4.6.1\lib\net462\System.Numerics.Vectors.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Runtime.CompilerServices.Unsafe, Version=6.0.3.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Runtime.CompilerServices.Unsafe.6.1.2\lib\net462\System.Runtime.CompilerServices.Unsafe.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Runtime.Serialization" />
+    <Reference Include="System.Text.Encodings.Web">
+      <HintPath>..\packages\System.Text.Encodings.Web.10.0.3\lib\net462\System.Text.Encodings.Web.dll</HintPath>
+      <Private>true</Private>
+    </Reference>
+    <Reference Include="System.Text.Json">
+      <HintPath>..\packages\System.Text.Json.10.0.3\lib\net462\System.Text.Json.dll</HintPath>
+      <Private>true</Private>
+    </Reference>
+    <Reference Include="System.Threading.Tasks.Extensions">
+      <HintPath>..\packages\System.Threading.Tasks.Extensions.4.6.3\lib\net462\System.Threading.Tasks.Extensions.dll</HintPath>
+      <Private>true</Private>
+    </Reference>
+    <Reference Include="System.Windows.Forms.DataVisualization" />
+    <Reference Include="System.Windows.Forms.DataVisualization.Design" />
+    <Reference Include="System.Xaml" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+    <Reference Include="UIAutomationProvider" />
+    <Reference Include="WindowsBase" />
+    <Reference Include="WindowsFormsIntegration" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="1 Defiend\cStyle.cs" />
+    <Compile Include="2 Sequence\cSeqGetImageProcessing.cs" />
+    <Compile Include="2 Sequence\eBrightenessLevel.cs" />
+    <Compile Include="2 Sequence\SequenceProc\cSequencProc.Works.cs" />
+    <Compile Include="2 Sequence\_Data\DBHstory\cDBHistoryResultProc.cs" />
+    <Compile Include="2 Sequence\_Data\cTact.cs" />
+    <Compile Include="9 Winfodws Forms\1 Main\cFrmInitializer.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="9 Winfodws Forms\1 Main\cFrmInitializer.designer.cs">
+      <DependentUpon>cFrmInitializer.cs</DependentUpon>
+    </Compile>
+    <Compile Include="9 Winfodws Forms\2 Screen Form\1 Recipe\cFrmRecipe.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="9 Winfodws Forms\2 Screen Form\1 Recipe\cFrmRecipe.Designer.cs">
+      <DependentUpon>cFrmRecipe.cs</DependentUpon>
+    </Compile>
+    <Compile Include="9 Winfodws Forms\2 Screen Form\1 Recipe\cFrmRecipeVisionCalibration.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="9 Winfodws Forms\2 Screen Form\1 Recipe\cFrmRecipeVisionCalibration.Designer.cs">
+      <DependentUpon>cFrmRecipeVisionCalibration.cs</DependentUpon>
+    </Compile>
+    <Compile Include="9 Winfodws Forms\2 Screen Form\1 Recipe\cFrmRecipeOffset.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="9 Winfodws Forms\2 Screen Form\1 Recipe\cFrmRecipeOffset.Designer.cs">
+      <DependentUpon>cFrmRecipeOffset.cs</DependentUpon>
+    </Compile>
+    <Compile Include="9 Winfodws Forms\2 Screen Form\1 Recipe\cFrmRecipeParameters.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="9 Winfodws Forms\2 Screen Form\1 Recipe\cFrmRecipeParameters.Designer.cs">
+      <DependentUpon>cFrmRecipeParameters.cs</DependentUpon>
+    </Compile>
+    <Compile Include="9 Winfodws Forms\2 Screen Form\2 Manual\cFrmManualCamCom.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="9 Winfodws Forms\2 Screen Form\2 Manual\cFrmManualCamCom.Designer.cs">
+      <DependentUpon>cFrmManualCamCom.cs</DependentUpon>
+    </Compile>
+    <Compile Include="9 Winfodws Forms\2 Screen Form\2 Manual\cFrmManualSdcCom.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="9 Winfodws Forms\2 Screen Form\2 Manual\cFrmManualSdcCom.Designer.cs">
+      <DependentUpon>cFrmManualSdcCom.cs</DependentUpon>
+    </Compile>
+    <Compile Include="9 Winfodws Forms\2 Screen Form\2 Manual\cFrmManualSequence.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="9 Winfodws Forms\2 Screen Form\2 Manual\cFrmManualSequence.Designer.cs">
+      <DependentUpon>cFrmManualSequence.cs</DependentUpon>
+    </Compile>
+    <Compile Include="9 Winfodws Forms\2 Screen Form\3 Monitor\cFrmFdc.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="9 Winfodws Forms\2 Screen Form\3 Monitor\cFrmFdc.Designer.cs">
+      <DependentUpon>cFrmFdc.cs</DependentUpon>
+    </Compile>
+    <Compile Include="9 Winfodws Forms\2 Screen Form\3 Monitor\cFrmEcm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="9 Winfodws Forms\2 Screen Form\3 Monitor\cFrmEcm.Designer.cs">
+      <DependentUpon>cFrmEcm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="9 Winfodws Forms\2 Screen Form\4 History\cFrmHistoryInsp.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="9 Winfodws Forms\2 Screen Form\4 History\cFrmHistoryStepTimeline.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="9 Winfodws Forms\2 Screen Form\4 History\cFrmHistoryStepTimeline.Designer.cs">
+      <DependentUpon>cFrmHistoryStepTimeline.cs</DependentUpon>
+    </Compile>
+    <Compile Include="9 Winfodws Forms\2 Screen Form\4 History\cFrmHistoryInsp.Designer.cs">
+      <DependentUpon>cFrmHistoryInsp.cs</DependentUpon>
+    </Compile>
+    <Compile Include="9 Winfodws Forms\2 Screen Form\5 Alarm\cFrmAlarm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="9 Winfodws Forms\2 Screen Form\5 Alarm\cFrmAlarm.Designer.cs">
+      <DependentUpon>cFrmAlarm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="9 Winfodws Forms\2 Screen Form\4 History\cFrmHistoryAlarm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="9 Winfodws Forms\2 Screen Form\4 History\cFrmHistoryAlarm.designer.cs">
+      <DependentUpon>cFrmHistoryAlarm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="9 Winfodws Forms\2 Screen Form\99 System\cFrmParameterEdit.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="9 Winfodws Forms\2 Screen Form\99 System\cFrmParameterEdit.Designer.cs">
+      <DependentUpon>cFrmParameterEdit.cs</DependentUpon>
+    </Compile>
+    <Compile Include="9 Winfodws Forms\2 Screen Form\99 System\cFrmSignalActionSetting.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="9 Winfodws Forms\2 Screen Form\99 System\cFrmSignalActionSetting.designer.cs">
+      <DependentUpon>cFrmSignalActionSetting.cs</DependentUpon>
+    </Compile>
+    <Compile Include="9 Winfodws Forms\2 Screen Form\99 System\SysConfigEquipment\cFrmSysConfigEquipmentNetworkDevice.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="9 Winfodws Forms\2 Screen Form\99 System\SysConfigEquipment\cFrmSysConfigEquipmentNetworkDevice.Designer.cs">
+      <DependentUpon>cFrmSysConfigEquipmentNetworkDevice.cs</DependentUpon>
+    </Compile>
+    <Compile Include="9 Winfodws Forms\2 Screen Form\99 System\SysConfigEquipment\cFrmSysConfigEquipmentAlarm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="9 Winfodws Forms\2 Screen Form\99 System\SysConfigEquipment\cFrmSysConfigEquipmentAlarm.Designer.cs">
+      <DependentUpon>cFrmSysConfigEquipmentAlarm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="9 Winfodws Forms\2 Screen Form\99 System\SysConfigEquipment\cFrmSysConfigEquipmentPosition.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="9 Winfodws Forms\2 Screen Form\99 System\SysConfigEquipment\cFrmSysConfigEquipmentPosition.Designer.cs">
+      <DependentUpon>cFrmSysConfigEquipmentPosition.cs</DependentUpon>
+    </Compile>
+    <Compile Include="9 Winfodws Forms\2 Screen Form\99 System\SysConfigMotor\cFrmSysConfigMotorAxesHome.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="9 Winfodws Forms\2 Screen Form\99 System\SysConfigMotor\cFrmSysConfigMotorAxesHome.Designer.cs">
+      <DependentUpon>cFrmSysConfigMotorAxesHome.cs</DependentUpon>
+    </Compile>
+    <Compile Include="9 Winfodws Forms\2 Screen Form\99 System\SysConfigMotor\cFrmSysConfigMotorAxesLimit.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="9 Winfodws Forms\2 Screen Form\99 System\SysConfigMotor\cFrmSysConfigMotorAxesLimit.Designer.cs">
+      <DependentUpon>cFrmSysConfigMotorAxesLimit.cs</DependentUpon>
+    </Compile>
+    <Compile Include="9 Winfodws Forms\2 Screen Form\99 System\SysConfigMotor\cFrmSysConfigMotorAxesSpeed.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="9 Winfodws Forms\2 Screen Form\99 System\SysConfigMotor\cFrmSysConfigMotorAxesSpeed.Designer.cs">
+      <DependentUpon>cFrmSysConfigMotorAxesSpeed.cs</DependentUpon>
+    </Compile>
+    <Compile Include="9 Winfodws Forms\2 Screen Form\99 System\SysConfigMotor\cFrmSysConfigMotorSetting.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="9 Winfodws Forms\2 Screen Form\99 System\SysConfigMotor\cFrmSysConfigMotorSetting.Designer.cs">
+      <DependentUpon>cFrmSysConfigMotorSetting.cs</DependentUpon>
+    </Compile>
+    <Compile Include="9 Winfodws Forms\2 Screen Form\99 System\SysConfigSignal\cFrmSysConfigSignalVirtualOutAciton.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="9 Winfodws Forms\2 Screen Form\99 System\SysConfigSignal\cFrmSysConfigSignalVirtualOutAciton.Designer.cs">
+      <DependentUpon>cFrmSysConfigSignalVirtualOutAciton.cs</DependentUpon>
+    </Compile>
+    <Compile Include="9 Winfodws Forms\2 Screen Form\99 System\SysConfigSignal\cFrmSysConfigSignalVirtual.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="9 Winfodws Forms\2 Screen Form\99 System\SysConfigSignal\cFrmSysConfigSignalVirtual.Designer.cs">
+      <DependentUpon>cFrmSysConfigSignalVirtual.cs</DependentUpon>
+    </Compile>
+    <Compile Include="9 Winfodws Forms\2 Screen Form\99 System\SysConfigSignal\cFrmSysConfigSignalSetting.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="9 Winfodws Forms\2 Screen Form\99 System\SysConfigSignal\cFrmSysConfigSignalSetting.Designer.cs">
+      <DependentUpon>cFrmSysConfigSignalSetting.cs</DependentUpon>
+    </Compile>
+    <Compile Include="9 Winfodws Forms\2 Screen Form\99 System\SysConfigSignal\cFrmSysConfigSignalList.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="9 Winfodws Forms\2 Screen Form\99 System\SysConfigSignal\cFrmSysConfigSignalList.Designer.cs">
+      <DependentUpon>cFrmSysConfigSignalList.cs</DependentUpon>
+    </Compile>
+    <Compile Include="9 Winfodws Forms\2 Screen Form\99 System\SysConfigMotor\cFrmSysConfigMotorAxes.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="9 Winfodws Forms\2 Screen Form\99 System\SysConfigMotor\cFrmSysConfigMotorAxes.Designer.cs">
+      <DependentUpon>cFrmSysConfigMotorAxes.cs</DependentUpon>
+    </Compile>
+    <Compile Include="9 Winfodws Forms\3 Popup\cPopupAlarmSolutionFlow.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="9 Winfodws Forms\3 Popup\cPopupAlarmSolutionFlow.designer.cs">
+      <DependentUpon>cPopupAlarmSolutionFlow.cs</DependentUpon>
+    </Compile>
+    <Compile Include="9 Winfodws Forms\3 Popup\cPopupAlarmSetting.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="9 Winfodws Forms\3 Popup\cPopupAlarmSetting.designer.cs">
+      <DependentUpon>cPopupAlarmSetting.cs</DependentUpon>
+    </Compile>
+    <Compile Include="9 Winfodws Forms\3 Popup\cPopupLogin.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="9 Winfodws Forms\3 Popup\cPopupLogin.designer.cs">
+      <DependentUpon>cPopupLogin.cs</DependentUpon>
+    </Compile>
+    <Compile Include="9 Winfodws Forms\3 Popup\cPopupAlarm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="9 Winfodws Forms\3 Popup\cPopupAlarm.designer.cs">
+      <DependentUpon>cPopupAlarm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="9 Winfodws Forms\3 Popup\cPopupBase.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="9 Winfodws Forms\3 Popup\cPopupBase.designer.cs">
+      <DependentUpon>cPopupBase.cs</DependentUpon>
+    </Compile>
+    <Compile Include="9 Winfodws Forms\3 Popup\cPopupTeaching.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="9 Winfodws Forms\3 Popup\cPopupTeaching.designer.cs">
+      <DependentUpon>cPopupTeaching.cs</DependentUpon>
+    </Compile>
+    <Compile Include="9 Winfodws Forms\2 Screen Form\_Base\cFrmScreenMenuBase.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="9 Winfodws Forms\2 Screen Form\_Base\cFrmScreenMenuBase.designer.cs">
+      <DependentUpon>cFrmScreenMenuBase.cs</DependentUpon>
+    </Compile>
+    <Compile Include="9 Winfodws Forms\2 Screen Form\_Base\cFrmScreenBase.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="9 Winfodws Forms\2 Screen Form\_Base\cFrmScreenBase.Designer.cs">
+      <DependentUpon>cFrmScreenBase.cs</DependentUpon>
+    </Compile>
+    <Compile Include="9 Winfodws Forms\2 Screen Form\_Base\cFrmParameterSetBase.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="9 Winfodws Forms\2 Screen Form\_Base\cFrmParameterSetBase.Designer.cs">
+      <DependentUpon>cFrmParameterSetBase.cs</DependentUpon>
+    </Compile>
+    <Compile Include="9 Winfodws Forms\3 Popup\PopupControls\cPopupLight.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="9 Winfodws Forms\3 Popup\PopupControls\cPopupLight.designer.cs">
+      <DependentUpon>cPopupLight.cs</DependentUpon>
+    </Compile>
+    <Compile Include="9 Winfodws Forms\3 Popup\PopupControls\cPopupTactList.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="9 Winfodws Forms\3 Popup\PopupControls\cPopupTactList.designer.cs">
+      <DependentUpon>cPopupTactList.cs</DependentUpon>
+    </Compile>
+    <Compile Include="9 Winfodws Forms\4 UserControls\cCtrArrowGraphic.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="9 Winfodws Forms\4 UserControls\cCtrComRichTextBox.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="9 Winfodws Forms\4 UserControls\cDataGridView.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="9 Winfodws Forms\1 Main\cFrmMainScreen.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="9 Winfodws Forms\1 Main\cFrmMainScreen.designer.cs">
+      <DependentUpon>cFrmMainScreen.cs</DependentUpon>
+    </Compile>
+    <Compile Include="9 Winfodws Forms\2 Screen Form\_Base\cFrmBase.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="9 Winfodws Forms\2 Screen Form\_Base\cFrmBase.designer.cs">
+      <DependentUpon>cFrmBase.cs</DependentUpon>
+    </Compile>
+    <Compile Include="9 Winfodws Forms\4 UserControls\cCtrSequenceState.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="9 Winfodws Forms\4 UserControls\cCtrSequenceState.Designer.cs">
+      <DependentUpon>cCtrSequenceState.cs</DependentUpon>
+    </Compile>
+    <Compile Include="9 Winfodws Forms\4 UserControls\cCtrAxisState.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="9 Winfodws Forms\4 UserControls\cCtrAxisState.Designer.cs">
+      <DependentUpon>cCtrAxisState.cs</DependentUpon>
+    </Compile>
+    <Compile Include="9 Winfodws Forms\4 UserControls\cCtrRecentLogViewer.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="9 Winfodws Forms\4 UserControls\cCtrRecentLogViewer.Designer.cs">
+      <DependentUpon>cCtrRecentLogViewer.cs</DependentUpon>
+    </Compile>
+    <Compile Include="9 Winfodws Forms\4 UserControls\cCtrSignalControl.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="9 Winfodws Forms\4 UserControls\cCtrSignalControl.designer.cs">
+      <DependentUpon>cCtrSignalControl.cs</DependentUpon>
+    </Compile>
+    <Compile Include="9 Winfodws Forms\1 Main\cFrmMain.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="9 Winfodws Forms\1 Main\cFrmMain.designer.cs">
+      <DependentUpon>cFrmMain.cs</DependentUpon>
+    </Compile>
+    <Compile Include="9 Winfodws Forms\2 Screen Form\_Base\cFrmSignalBase.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="9 Winfodws Forms\4 UserControls\cCtrFDCItem.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="9 Winfodws Forms\4 UserControls\cCtrFDCItem.designer.cs">
+      <DependentUpon>cCtrFDCItem.cs</DependentUpon>
+    </Compile>
+    <Compile Include="9 Winfodws Forms\4 UserControls\cDoorState.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="9 Winfodws Forms\4 UserControls\cDoorState.Designer.cs">
+      <DependentUpon>cDoorState.cs</DependentUpon>
+    </Compile>
+    <Compile Include="2 Sequence\Base\cHandShake.cs" />
+    <Compile Include="2 Sequence\SequenceProc\cSequencProc.Interlock.cs" />
+    <Compile Include="2 Sequence\SequenceProc\cSequencProc.Monitoring.cs" />
+    <Compile Include="2 Sequence\_Data\eDryRunMode.cs" />
+    <Compile Include="2 Sequence\cSeqInspImageProcessing.cs" />
+    <Compile Include="ImgLoaderRobot.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>ImgLoaderRobot.resx</DependentUpon>
+    </Compile>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <Compile Include="1 Defiend\Alarm\cAlarmInfo.cs" />
+    <Compile Include="1 Defiend\IO\cActionProc.Init.cs" />
+    <Compile Include="1 Defiend\IO\cActionItem.cs" />
+    <Compile Include="1 Defiend\IO\cActionProc.cs" />
+    <Compile Include="1 Defiend\UserDefine\Address\CCLINK\eCCLINKWBitY.cs" />
+    <Compile Include="1 Defiend\UserDefine\Address\CCLINK\eCCLINKWBitX.cs" />
+    <Compile Include="1 Defiend\UserDefine\Address\CCLINK\eCCLINKBitY.cs" />
+    <Compile Include="1 Defiend\UserDefine\Address\CCLINK\eCCLINKBitX.cs" />
+    <Compile Include="1 Defiend\UserDefine\Address\eXA.cs" />
+    <Compile Include="1 Defiend\UserDefine\Address\Melsec\eMelsecBitX.cs" />
+    <Compile Include="1 Defiend\UserDefine\Address\Melsec\eMelsecBitY.cs" />
+    <Compile Include="1 Defiend\UserDefine\Address\Melsec\eMelsecWBitX.cs" />
+    <Compile Include="1 Defiend\UserDefine\Address\Melsec\eMelsecWBitY.cs" />
+    <Compile Include="1 Defiend\UserDefine\Alarm\eAlarm.cs" />
+    <Compile Include="1 Defiend\UserDefine\cParams.cs" />
+    <Compile Include="1 Defiend\UserDefine\Motion\cAxisAttribute.cs" />
+    <Compile Include="1 Defiend\__SystemClass\Attributes\cPartAttribute.cs" />
+    <Compile Include="1 Defiend\UserDefine\Address\eAction.cs" />
+    <Compile Include="1 Defiend\UserDefine\Address\eIOBoard.cs" />
+    <Compile Include="1 Defiend\UserDefine\Parts\eParts.cs" />
+    <Compile Include="1 Defiend\__SystemClass\Enum\eKindParam.cs" />
+    <Compile Include="1 Defiend\__SystemClass\Enum\eRunMode.cs" />
+    <Compile Include="1 Defiend\IO\cIO.cs" />
+    <Compile Include="1 Defiend\UserDefine\Motion\cOffset.cs" />
+    <Compile Include="1 Defiend\__SystemClass\Attributes\cParameterAttribute.cs" />
+    <Compile Include="1 Defiend\UserDefine\Motion\eAxes.cs" />
+    <Compile Include="1 Defiend\Alarm\cAlarmProc.cs" />
+    <Compile Include="1 Defiend\Alarm\cAlarmProcBase.cs" />
+    <Compile Include="1 Defiend\__SystemClass\cFilePaths.cs" />
+    <Compile Include="1 Defiend\__SystemClass\cGlobalEvents.cs" />
+    <Compile Include="1 Defiend\__SystemClass\cGridViewStyle.cs" />
+    <Compile Include="2 Sequence\Base\sStepHistory.cs" />
+    <Compile Include="2 Sequence\cSeqCalibrationProcessing.cs" />
+    <Compile Include="2 Sequence\Base\cSequenceBase.cs" />
+    <Compile Include="2 Sequence\Base\cSequenceProcBase.cs" />
+    <Compile Include="2 Sequence\Base\ISequence.cs" />
+    <Compile Include="2 Sequence\SequenceProc\cSequencProc.cs" />
+    <Compile Include="cVersion.cs" />
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="1 Defiend\__SystemClass\cGlobal.cs" />
+    <Compile Include="1 Defiend\UserDefine\Motion\ePosition.cs" />
+    <Compile Include="1 Defiend\UserDefine\Address\eY.cs" />
+    <Compile Include="1 Defiend\UserDefine\Address\eX.cs" />
+    <Compile Include="1 Defiend\__SystemClass\Enum\eRunState.cs" />
+    <Compile Include="1 Defiend\__SystemClass\Defined.Delegate.cs" />
+    <Compile Include="1 Defiend\Alarm\eAlarmType.cs" />
+    <Compile Include="1 Defiend\Alarm\eAlarmLevel.cs" />
+    <Compile Include="1 Defiend\__SystemClass\Enum\eLogKind.cs" />
+    <Compile Include="1 Defiend\__SystemClass\Enum\eMode.cs" />
+    <Compile Include="1 Defiend\_Position\cPosition.cs" />
+    <Compile Include="1 Defiend\__ParameterSystem\cParameter.cs" />
+    <Compile Include="1 Defiend\__ParameterSystem\cParamScreenMaker.cs" />
+    <Compile Include="_Comunication_CTR\cCTRComBase.cs" />
+    <Compile Include="_Comunication_CTR\cCTRComMessages.cs" />
+    <Compile Include="_Comunication_CTR\cExtendedStringWriter.cs" />
+    <Compile Include="_Comunication_CTR\cCTRComLink.cs" />
+    <Compile Include="_Device\cDigitalControllerPDS.cs" />
+    <Compile Include="_RobotVision\CalibrationData2D.cs" />
+    <Compile Include="_RobotVision\Example.cs" />
+    <Compile Include="_RobotVision\MasterAlignment2D.cs" />
+    <Compile Include="_RobotVision\MasterPositionData2D.cs" />
+    <Compile Include="_RobotVision\RobotVisionCalibration2D.cs" />
+    <EmbeddedResource Include="9 Winfodws Forms\2 Screen Form\1 Recipe\cFrmRecipeVisionCalibration.resx">
+      <DependentUpon>cFrmRecipeVisionCalibration.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="9 Winfodws Forms\2 Screen Form\4 History\cFrmHistoryStepTimeline.resx">
+      <DependentUpon>cFrmHistoryStepTimeline.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="9 Winfodws Forms\1 Main\cFrmInitializer.resx">
+      <DependentUpon>cFrmInitializer.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="9 Winfodws Forms\1 Main\cFrmMain.resx">
+      <DependentUpon>cFrmMain.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="9 Winfodws Forms\1 Main\cFrmMainScreen.resx">
+      <DependentUpon>cFrmMainScreen.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="9 Winfodws Forms\2 Screen Form\1 Recipe\cFrmRecipeOffset.resx">
+      <DependentUpon>cFrmRecipeOffset.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="9 Winfodws Forms\2 Screen Form\2 Manual\cFrmManualCamCom.resx">
+      <DependentUpon>cFrmManualCamCom.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="9 Winfodws Forms\2 Screen Form\2 Manual\cFrmManualSdcCom.resx">
+      <DependentUpon>cFrmManualSdcCom.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="9 Winfodws Forms\2 Screen Form\3 Monitor\cFrmFdc.resx">
+      <DependentUpon>cFrmFdc.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="9 Winfodws Forms\2 Screen Form\3 Monitor\cFrmEcm.resx">
+      <DependentUpon>cFrmEcm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="9 Winfodws Forms\2 Screen Form\4 History\cFrmHistoryInsp.resx">
+      <DependentUpon>cFrmHistoryInsp.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="9 Winfodws Forms\2 Screen Form\5 Alarm\cFrmAlarm.resx">
+      <DependentUpon>cFrmAlarm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="9 Winfodws Forms\2 Screen Form\99 System\cFrmSignalActionSetting.resx">
+      <DependentUpon>cFrmSignalActionSetting.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="9 Winfodws Forms\2 Screen Form\_Base\cFrmBase.resx">
+      <DependentUpon>cFrmBase.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="9 Winfodws Forms\2 Screen Form\1 Recipe\cFrmRecipe.resx">
+      <DependentUpon>cFrmRecipe.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="9 Winfodws Forms\2 Screen Form\1 Recipe\cFrmRecipeParameters.resx">
+      <DependentUpon>cFrmRecipeParameters.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="9 Winfodws Forms\2 Screen Form\2 Manual\cFrmManualSequence.resx">
+      <DependentUpon>cFrmManualSequence.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="9 Winfodws Forms\2 Screen Form\4 History\cFrmHistoryAlarm.resx">
+      <DependentUpon>cFrmHistoryAlarm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="9 Winfodws Forms\2 Screen Form\99 System\cFrmParameterEdit.resx">
+      <DependentUpon>cFrmParameterEdit.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="9 Winfodws Forms\2 Screen Form\99 System\SysConfigEquipment\cFrmSysConfigEquipmentNetworkDevice.resx">
+      <DependentUpon>cFrmSysConfigEquipmentNetworkDevice.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="9 Winfodws Forms\2 Screen Form\99 System\SysConfigEquipment\cFrmSysConfigEquipmentAlarm.resx">
+      <DependentUpon>cFrmSysConfigEquipmentAlarm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="9 Winfodws Forms\2 Screen Form\99 System\SysConfigEquipment\cFrmSysConfigEquipmentPosition.resx">
+      <DependentUpon>cFrmSysConfigEquipmentPosition.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="9 Winfodws Forms\2 Screen Form\99 System\SysConfigMotor\cFrmSysConfigMotorAxesHome.resx">
+      <DependentUpon>cFrmSysConfigMotorAxesHome.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="9 Winfodws Forms\2 Screen Form\99 System\SysConfigMotor\cFrmSysConfigMotorAxesLimit.resx">
+      <DependentUpon>cFrmSysConfigMotorAxesLimit.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="9 Winfodws Forms\2 Screen Form\99 System\SysConfigMotor\cFrmSysConfigMotorAxesSpeed.resx">
+      <DependentUpon>cFrmSysConfigMotorAxesSpeed.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="9 Winfodws Forms\2 Screen Form\99 System\SysConfigMotor\cFrmSysConfigMotorSetting.resx">
+      <DependentUpon>cFrmSysConfigMotorSetting.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="9 Winfodws Forms\2 Screen Form\99 System\SysConfigSignal\cFrmSysConfigSignalVirtualOutAciton.resx">
+      <DependentUpon>cFrmSysConfigSignalVirtualOutAciton.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="9 Winfodws Forms\2 Screen Form\99 System\SysConfigSignal\cFrmSysConfigSignalVirtual.resx">
+      <DependentUpon>cFrmSysConfigSignalVirtual.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="9 Winfodws Forms\2 Screen Form\99 System\SysConfigSignal\cFrmSysConfigSignalSetting.resx">
+      <DependentUpon>cFrmSysConfigSignalSetting.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="9 Winfodws Forms\2 Screen Form\99 System\SysConfigSignal\cFrmSysConfigSignalList.resx">
+      <DependentUpon>cFrmSysConfigSignalList.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="9 Winfodws Forms\2 Screen Form\99 System\SysConfigMotor\cFrmSysConfigMotorAxes.resx">
+      <DependentUpon>cFrmSysConfigMotorAxes.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="9 Winfodws Forms\2 Screen Form\_Base\cFrmSignalBase.resx">
+      <DependentUpon>cFrmSignalBase.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="9 Winfodws Forms\3 Popup\cPopupAlarmSolutionFlow.resx">
+      <DependentUpon>cPopupAlarmSolutionFlow.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="9 Winfodws Forms\3 Popup\cPopupAlarmSetting.resx">
+      <DependentUpon>cPopupAlarmSetting.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="9 Winfodws Forms\3 Popup\cPopupLogin.resx">
+      <DependentUpon>cPopupLogin.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="9 Winfodws Forms\3 Popup\cPopupAlarm.resx">
+      <DependentUpon>cPopupAlarm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="9 Winfodws Forms\3 Popup\cPopupBase.resx">
+      <DependentUpon>cPopupBase.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="9 Winfodws Forms\3 Popup\cPopupTeaching.resx">
+      <DependentUpon>cPopupTeaching.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="9 Winfodws Forms\2 Screen Form\_Base\cFrmScreenMenuBase.resx">
+      <DependentUpon>cFrmScreenMenuBase.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="9 Winfodws Forms\2 Screen Form\_Base\cFrmScreenBase.resx">
+      <DependentUpon>cFrmScreenBase.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="9 Winfodws Forms\2 Screen Form\_Base\cFrmParameterSetBase.resx">
+      <DependentUpon>cFrmParameterSetBase.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="9 Winfodws Forms\3 Popup\PopupControls\cPopupLight.resx">
+      <DependentUpon>cPopupLight.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="9 Winfodws Forms\3 Popup\PopupControls\cPopupTactList.resx">
+      <DependentUpon>cPopupTactList.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="9 Winfodws Forms\4 UserControls\cCtrSequenceState.resx">
+      <DependentUpon>cCtrSequenceState.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="9 Winfodws Forms\4 UserControls\cCtrAxisState.resx">
+      <DependentUpon>cCtrAxisState.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="9 Winfodws Forms\4 UserControls\cCtrRecentLogViewer.resx">
+      <DependentUpon>cCtrRecentLogViewer.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="9 Winfodws Forms\4 UserControls\cCtrSignalControl.resx">
+      <DependentUpon>cCtrSignalControl.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="9 Winfodws Forms\4 UserControls\cCtrFDCItem.resx">
+      <DependentUpon>cCtrFDCItem.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="9 Winfodws Forms\4 UserControls\cDoorState.resx">
+      <DependentUpon>cDoorState.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ImgLoaderRobot.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>ImgLoaderRobot.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <SubType>Designer</SubType>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+    </EmbeddedResource>
+    <None Include="packages.config" />
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\_Gray10.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\_Gray15.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\_Green15.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\_Red15.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Alarm gray.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Alarm Red.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\ArrowBtGray.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\BackgroundImage.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\BackgroundImage2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\22.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\LArrowLine.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Melody off.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Melody_On.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\RArrowLine.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\receive.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\receive20.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\RIGHTCLICK.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Send.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Send20.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\21.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\alarmArrow.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\Drv.OpenCv\Drv.OpenCv.csproj">
+      <Project>{acc0a12b-618b-4843-bee3-e987aeb4ca2d}</Project>
+      <Name>Drv.OpenCv</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\ImageDisplayPlus\ImageDisplayPlus.csproj">
+      <Project>{a914a28d-b062-4714-af84-d67e949af225}</Project>
+      <Name>ImageDisplayPlus</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Library\Drv.Control\Drv.Control.csproj">
+      <Project>{94941a4f-68ba-4814-9f4a-0bdf9d55b20c}</Project>
+      <Name>Drv.Control</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Library\Drv.Log\Drv.Log.csproj">
+      <Project>{64101cc5-2332-4fab-8959-c6f0927aca89}</Project>
+      <Name>Drv.Log</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Library\Drv.MotionController\Drv.RobotController.csproj">
+      <Project>{7bcdda48-ac51-4acd-a13b-1f7111f4c3a6}</Project>
+      <Name>Drv.RobotController</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Library\Drv.Net\Drv.Net.csproj">
+      <Project>{ae19f724-000a-49a8-96ed-eb8cb8626f73}</Project>
+      <Name>Drv.Net</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Library\Drv.StepTimeline\Drv.StepTimeline.csproj">
+      <Project>{6cd630d3-41ed-49e0-a588-c8fa08098815}</Project>
+      <Name>Drv.StepTimeline</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Library\Drv.Util\Drv.Util.csproj">
+      <Project>{452775f9-8ea3-44f3-b5b0-feebd70c89ee}</Project>
+      <Name>Drv.Util</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\ProjectCommon.IO\ProjectCommon.IO.csproj">
+      <Project>{f69b5f1f-5758-4ea4-9ad7-a2732354df99}</Project>
+      <Name>ProjectCommon.IO</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\ProjectCommon.Parameters\ProjectCommon.Parameters.csproj">
+      <Project>{303e2333-4e3d-4e2a-9876-d02c209c0576}</Project>
+      <Name>ProjectCommon.Parameters</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\ProjectCommon.Point\ProjectCommon.Points.csproj">
+      <Project>{c1de868f-3d45-474a-a943-f54f1184e98d}</Project>
+      <Name>ProjectCommon.Points</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\ProjectCommon\ProjectCommon.csproj">
+      <Project>{ea88078d-71e7-4f82-8fbb-bf4ae984534d}</Project>
+      <Name>ProjectCommon</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SystemLibrary\SysConfigDBProc\SysConfigDBProc.csproj">
+      <Project>{02c26d44-f021-4a44-9337-af1760ff4378}</Project>
+      <Name>SysConfigDBProc</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\cursor.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Favourite.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Favourite_20.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <BootstrapperPackage Include=".NETFramework,Version=v4.6">
+      <Visible>False</Visible>
+      <ProductName>Microsoft .NET Framework 4.6%28x86 및 x64%29</ProductName>
+      <Install>true</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Net.Framework.3.5.SP1">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 3.5 SP1</ProductName>
+      <Install>false</Install>
+    </BootstrapperPackage>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\clean_15.png" />
+    <Content Include="ETS_INCARRIER.ico" />
+    <None Include="Resources\ETS ICON.png" />
+    <None Include="Resources\AlarmW.png" />
+    <None Include="Resources\repeatGray.png" />
+    <None Include="Resources\repeatGreen.png" />
+    <None Include="Resources\OnGray.png" />
+    <None Include="Resources\OnGreen.png" />
+    <None Include="Resources\Image1.bmp" />
+    <None Include="Resources\_Gray.png" />
+    <None Include="Resources\_Green.png" />
+    <None Include="Resources\_Red.png" />
+    <None Include="Resources\_Green_25.png" />
+    <None Include="Resources\_Red_25.png" />
+    <None Include="Resources\_Gray_25.png" />
+    <None Include="Resources\_Red_20.png" />
+    <None Include="Resources\_Gray_20.png" />
+    <None Include="Resources\_Green_20.png" />
+    <None Include="Resources\72.png" />
+    <None Include="Resources\19.png" />
+    <None Include="Resources\23.png" />
+    <None Include="Resources\24.png" />
+    <None Include="Resources\28.png" />
+    <None Include="Resources\71.png" />
+    <None Include="Resources\lbAlign.Image.png" />
+    <None Include="Resources\lbHome.Image.png" />
+    <None Include="Resources\lbReset.Image.png" />
+    <None Include="Resources\lbVacuum.Image.png" />
+    <None Include="Resources\lbStop.Image.png" />
+    <None Include="Resources\_Gray1.png" />
+    <None Include="Resources\cw.png" />
+    <None Include="Resources\ccw.png" />
+    <None Include="Resources\Reset2.png" />
+    <None Include="Resources\stop.png" />
+    <None Include="Resources\RB01_TR_O.png" />
+    <None Include="Resources\RB01_TR_X.png" />
+    <None Include="Resources\RB01_BL_O.png" />
+    <None Include="Resources\RB01_BL_X.png" />
+    <None Include="Resources\RB01_BML_O.png" />
+    <None Include="Resources\RB01_BML_X.png" />
+    <None Include="Resources\RB01_BMR_O.png" />
+    <None Include="Resources\RB01_BMR_X.png" />
+    <None Include="Resources\RB01_BR_O.png" />
+    <None Include="Resources\RB01_BR_X.png" />
+    <None Include="Resources\RB01_H_O.png" />
+    <None Include="Resources\RB01_H_X.png" />
+    <None Include="Resources\RB01_IN1_O.png" />
+    <None Include="Resources\RB01_IN1_X.png" />
+    <None Include="Resources\RB01_IN2_O.png" />
+    <None Include="Resources\RB01_IN2_X.png" />
+    <None Include="Resources\RB01_M_O.png" />
+    <None Include="Resources\RB01_M_X.png" />
+    <None Include="Resources\RB01_OUT1_O.png" />
+    <None Include="Resources\RB01_OUT1_X.png" />
+    <None Include="Resources\RB01_OUT2_O.png" />
+    <None Include="Resources\RB01_OUT2_X.png" />
+    <None Include="Resources\RB01_TL_O.png" />
+    <None Include="Resources\RB01_TL_X.png" />
+    <None Include="Resources\RB01_TML_O.png" />
+    <None Include="Resources\RB01_TML_X.png" />
+    <None Include="Resources\RB01_TMR_O.png" />
+    <None Include="Resources\RB01_TMR_X.png" />
+    <None Include="Resources\200525_0046239385_HA02630.bmp" />
+    <None Include="Resources\1_1.BMP" />
+    <None Include="Resources\1_2.BMP" />
+    <None Include="Resources\2_1.BMP" />
+    <None Include="Resources\2_2.BMP" />
+    <None Include="Resources\3_1.BMP" />
+    <None Include="Resources\3_2.BMP" />
+    <None Include="Resources\_Green10.png" />
+    <None Include="Resources\exec-28e694ed-15a8-45f5-acb4-724070607470.png" />
+    <None Include="Resources\Full.png" />
+    <None Include="Resources\fit.png" />
+    <None Include="Resources\live.png" />
+    <None Include="Resources\Grap.png" />
+    <None Include="Resources\Light.png" />
+    <None Include="Resources\Save.png" />
+    <None Include="Resources\Retry.png" />
+    <Content Include="Revision.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\wafer.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\wafer1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <Folder Include="2 Sequence\_Data\CsvLog\" />
+    <Folder Include="2 Sequence\_Data\DBData\" />
+  </ItemGroup>
+  <ItemGroup>
+    <Analyzer Include="C:\Program Files\Cognex\VisionPro\ReferencedAssemblies\Cognex.VisionPro.Core.dll" />
+    <Analyzer Include="C:\Program Files\Cognex\VisionPro\ReferencedAssemblies\Cognex.VisionPro.dll" />
+    <Analyzer Include="C:\Program Files\Cognex\VisionPro\ReferencedAssemblies\Cognex.VisionPro.QuickBuild.Controls.dll" />
+    <Analyzer Include="C:\Program Files\Cognex\VisionPro\ReferencedAssemblies\Cognex.VisionPro.QuickBuild.Core.dll" />
+    <Analyzer Include="C:\Program Files\Cognex\VisionPro\ReferencedAssemblies\Cognex.VisionPro.ToolGroup.dll" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <PropertyGroup>
+    <PostBuildEvent>CD $(SolutionDir)
+rem START Backup.bat</PostBuildEvent>
+  </PropertyGroup>
+  <Target Name="EnsureNuGetPackageBuildImports" BeforeTargets="PrepareForBuild">
+    <PropertyGroup>
+      <ErrorText>이 프로젝트는 이 컴퓨터에 없는 NuGet 패키지를 참조합니다. 해당 패키지를 다운로드하려면 NuGet 패키지 복원을 사용하십시오. 자세한 내용은 http://go.microsoft.com/fwlink/?LinkID=322105를 참조하십시오. 누락된 파일은 {0}입니다.</ErrorText>
+    </PropertyGroup>
+    <Error Condition="!Exists('..\packages\EntityFramework.6.4.4\build\EntityFramework.props')" Text="$([System.String]::Format('$(ErrorText)', '..\packages\EntityFramework.6.4.4\build\EntityFramework.props'))" />
+    <Error Condition="!Exists('..\packages\EntityFramework.6.4.4\build\EntityFramework.targets')" Text="$([System.String]::Format('$(ErrorText)', '..\packages\EntityFramework.6.4.4\build\EntityFramework.targets'))" />
+    <Error Condition="!Exists('..\packages\Microsoft.Bcl.AsyncInterfaces.10.0.3\lib\net462\Microsoft.Bcl.AsyncInterfaces.dll')" Text="$([System.String]::Format('$(ErrorText)', '..\packages\Microsoft.Bcl.AsyncInterfaces.10.0.3\lib\net462\Microsoft.Bcl.AsyncInterfaces.dll'))" />
+    <Error Condition="!Exists('..\packages\System.IO.Pipelines.10.0.3\lib\net462\System.IO.Pipelines.dll')" Text="$([System.String]::Format('$(ErrorText)', '..\packages\System.IO.Pipelines.10.0.3\lib\net462\System.IO.Pipelines.dll'))" />
+    <Error Condition="!Exists('..\packages\System.Text.Encodings.Web.10.0.3\lib\net462\System.Text.Encodings.Web.dll')" Text="$([System.String]::Format('$(ErrorText)', '..\packages\System.Text.Encodings.Web.10.0.3\lib\net462\System.Text.Encodings.Web.dll'))" />
+    <Error Condition="!Exists('..\packages\System.Text.Json.10.0.3\lib\net462\System.Text.Json.dll')" Text="$([System.String]::Format('$(ErrorText)', '..\packages\System.Text.Json.10.0.3\lib\net462\System.Text.Json.dll'))" />
+    <Error Condition="!Exists('..\packages\System.Threading.Tasks.Extensions.4.6.3\lib\net462\System.Threading.Tasks.Extensions.dll')" Text="$([System.String]::Format('$(ErrorText)', '..\packages\System.Threading.Tasks.Extensions.4.6.3\lib\net462\System.Threading.Tasks.Extensions.dll'))" />
+  </Target>
+  <Import Project="..\packages\EntityFramework.6.4.4\build\EntityFramework.targets" Condition="Exists('..\packages\EntityFramework.6.4.4\build\EntityFramework.targets')" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>

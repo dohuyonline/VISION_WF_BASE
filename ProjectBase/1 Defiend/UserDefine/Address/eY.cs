@@ -1,0 +1,78 @@
+﻿
+
+using VisionBase;
+using SignalController;
+using SignalController.Attributes;
+
+namespace IO.UserDefine.Address
+{
+    [cXYDefine("CCLINK", eXYType.YBIT)]
+    public enum eY
+    {
+        [cAddress(128, "01Y00", eParts.SPARE)] SPARE_128,
+        [cAddress(129, "01Y01", eParts.ETC)] MANUAL_START_BUTTON_01_LAMP,
+        [cAddress(130, "01Y02", eParts.ETC)] MANUAL_START_BUTTON_02_LAMP,
+        [cAddress(131, "01Y03", eParts.ETC)] STOP_BUTTON_LAMP_ON,
+        [cAddress(132, "01Y04", eParts.ETC)] RESET_BUTTON_LAMP_ON,
+        [cAddress(133, "01Y05", eParts.SAFETY)] MODE_KEY_SOL_ON,
+        [cAddress(134, "01Y06", eParts.ETC)] ELBOX_FAN_STOP,
+        [cAddress(135, "01Y07", eParts.CYLINDER)] ROBOT_CYLINDER_UP,
+        [cAddress(136, "01Y08", eParts.CYLINDER)] ROBOT_CYLINDER_DOWN,
+        [cAddress(137, "01Y09", eParts.ETC)] LIGHT_CURTAIN_MUTE_01,
+        [cAddress(138, "01Y10", eParts.ETC)] LIGHT_CURTAIN_MUTE_02,
+        [cAddress(139, "01Y11", eParts.ETC)] TOWER_LAMP_RED,
+        [cAddress(140, "01Y12", eParts.ETC)] TOWER_LAMP_YELLOW,
+        [cAddress(141, "01Y13", eParts.ETC)] TOWER_LAMP_GREEN,
+        [cAddress(142, "01Y14", eParts.ETC)] TOWER_LAMP_BUZZER,
+        [cAddress(143, "01Y15", eParts.ETC)] LIGHT_CURTAIN_MUTING_LAMP_ON,
+        [cAddress(144, "01Y16", eParts.ETC)] VOICEPHONE1_ON,
+        [cAddress(145, "01Y17", eParts.ETC)] VOICEPHONE2_ON,
+        [cAddress(146, "01Y18", eParts.ETC)] VOICEPHONE3_ON,
+        [cAddress(147, "01Y19", eParts.ETC)] FRONT_SLIDE_DOOR_OPEN,
+        [cAddress(148, "01Y20", eParts.CYLINDER)] PANEL_CLAMP_01_CYLINDER_UP,
+        [cAddress(149, "01Y21", eParts.CYLINDER)] PANEL_CLAMP_01_CYLINDER_DOWN,
+        [cAddress(150, "01Y22", eParts.CYLINDER)] PANEL_CLAMP_02_CYLINDER_UP,
+        [cAddress(151, "01Y23", eParts.CYLINDER)] PANEL_CLAMP_02_CYLINDER_DOWN,
+        [cAddress(152, "01Y24", eParts.CYLINDER)] PANEL_CLAMP_03_CYLINDER_UP,
+        [cAddress(153, "01Y25", eParts.CYLINDER)] PANEL_CLAMP_03_CYLINDER_DOWN,
+        [cAddress(154, "01Y26", eParts.CYLINDER)] PANEL_CLAMP_04_CYLINDER_UP,
+        [cAddress(155, "01Y27", eParts.CYLINDER)] PANEL_CLAMP_04_CYLINDER_DOWN,
+        [cAddress(156, "01Y28", eParts.ETC)] AUTO_START_BUTTON_LAMP_ON,
+        [cAddress(157, "01Y29", eParts.ETC)] MCR_1_TRIGGER,
+        [cAddress(158, "01Y30", eParts.ETC)] MCR_2_TRIGGER,
+        [cAddress(159, "01Y31", eParts.SPARE)] SPARE_159,
+        [cAddress(160, "02Y00", eParts.CYLINDER)] STOPPER_01_CYLINDER_FOWARD,
+        [cAddress(161, "02Y01", eParts.CYLINDER)] STOPPER_01_CYLINDER_BACKWARD,
+        [cAddress(162, "02Y02", eParts.CYLINDER)] STOPPER_02_CYLINDER_FOWARD,
+        [cAddress(163, "02Y03", eParts.CYLINDER)] STOPPER_02_CYLINDER_BACKWARD,
+        [cAddress(164, "02Y04", eParts.CYLINDER)] STOPPER_03_CYLINDER_FOWARD,
+        [cAddress(165, "02Y05", eParts.CYLINDER)] STOPPER_03_CYLINDER_BACKWARD,
+        [cAddress(166, "02Y06", eParts.CYLINDER)] STOPPER_04_CYLINDER_FOWARD,
+        [cAddress(167, "02Y07", eParts.CYLINDER)] STOPPER_04_CYLINDER_BACKWARD,
+        [cAddress(168, "02Y08", eParts.CYLINDER)] CENTER_01_CYLINDER_FOWARD,
+        [cAddress(169, "02Y09", eParts.CYLINDER)] CENTER_01_CYLINDER_BACKWARD,
+        [cAddress(170, "02Y10", eParts.CYLINDER)] CENTER_02_CYLINDER_FOWARD,
+        [cAddress(171, "02Y11", eParts.CYLINDER)] CENTER_02_CYLINDER_BACKWARD,
+        [cAddress(172, "02Y12", eParts.CYLINDER)] CENTER_03_CYLINDER_FOWARD,
+        [cAddress(173, "02Y13", eParts.CYLINDER)] CENTER_03_CYLINDER_BACKWARD,
+        [cAddress(174, "02Y14", eParts.CYLINDER)] CENTER_04_CYLINDER_FOWARD,
+        [cAddress(175, "02Y15", eParts.CYLINDER)] CENTER_04_CYLINDER_BACKWARD,
+        [cAddress(176, "02Y16", eParts.SPARE)] SPARE_176,
+        [cAddress(177, "02Y17", eParts.FAN)] PCBOX_FAN_STOP,
+        [cAddress(178, "02Y18", eParts.SPARE)] SPARE_178,
+        [cAddress(179, "02Y19", eParts.SPARE)] SPARE_179,
+        [cAddress(180, "02Y20", eParts.SPARE)] SPARE_180,
+        [cAddress(181, "02Y21", eParts.SPARE)] SPARE_181,
+        [cAddress(182, "02Y22", eParts.SPARE)] SPARE_182,
+        [cAddress(183, "02Y23", eParts.SPARE)] SPARE_183,
+        [cAddress(184, "02Y24", eParts.PIO)] AC_ABLE,
+        [cAddress(185, "02Y25", eParts.PIO)] AC_EMERGENCY,
+        [cAddress(186, "02Y26", eParts.SPARE)] AC_RCV_ABLE,
+        [cAddress(187, "02Y27", eParts.PIO)] AC_RCV_START,
+        [cAddress(188, "02Y28", eParts.PIO)] AC_RCV_COMPLETE,
+        [cAddress(189, "02Y29", eParts.PIO)] AC_REQ_CV_RUN,
+        [cAddress(190, "02Y30", eParts.SPARE)] SPARE_190,
+        [cAddress(191, "02Y31", eParts.SPARE)] SPARE_191,
+
+    }
+}

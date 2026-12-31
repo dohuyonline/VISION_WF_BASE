@@ -1,0 +1,151 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="12.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProductVersion>8.0.30703</ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{7BCDDA48-AC51-4ACD-A13B-1F7111F4C3A6}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>RobotController</RootNamespace>
+    <AssemblyName>RobotController</AssemblyName>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <TargetFrameworkProfile />
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>TRACE;DEBUG;IsSimulator</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <DocumentationFile>
+    </DocumentationFile>
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="cBitCalculate.cs" />
+    <Compile Include="cCrc.cs" />
+    <Compile Include="cVersion.cs" />
+    <Compile Include="Defined.Delegate.cs" />
+    <Compile Include="GlobalSuppressions.cs" />
+    <Compile Include="MotionController\1. Controllers\1.TestController\cTestAxis.cs" />
+    <Compile Include="MotionController\1. Controllers\2.Ajin\AXL\AXA.cs" />
+    <Compile Include="MotionController\1. Controllers\2.Ajin\AXL\AXC.cs" />
+    <Compile Include="MotionController\1. Controllers\2.Ajin\AXL\AXD.cs" />
+    <Compile Include="MotionController\1. Controllers\2.Ajin\AXL\AXDev.cs" />
+    <Compile Include="MotionController\1. Controllers\2.Ajin\AXL\AXHD.cs" />
+    <Compile Include="MotionController\1. Controllers\2.Ajin\AXL\AXHS.cs" />
+    <Compile Include="MotionController\1. Controllers\2.Ajin\AXL\AXL.cs" />
+    <Compile Include="MotionController\1. Controllers\2.Ajin\AXL\AXM.cs" />
+    <Compile Include="MotionController\1. Controllers\2.Ajin\cAjinAxis.cs" />
+    <Compile Include="MotionController\1. Controllers\2.Ajin\cAjinController.cs" />
+    <Compile Include="MotionController\1. Controllers\3.EZMotionE\cEzAxisE.cs" />
+    <Compile Include="MotionController\1. Controllers\3.EZMotionE\cEzControllerE.cs" />
+    <Compile Include="MotionController\1. Controllers\3.EZMotionE\Lib\EziPlusE.cs" />
+    <Compile Include="MotionController\1. Controllers\3.EZMotionE\Lib\EziPlusE.Defined.cs" />
+    <Compile Include="MotionController\1. Controllers\4.EZMotionR\cEzAxisR.cs" />
+    <Compile Include="MotionController\1. Controllers\4.EZMotionR\cEzControllerR.cs" />
+    <Compile Include="MotionController\1. Controllers\4.EZMotionR\Lib\CRC16.cs" />
+    <Compile Include="MotionController\1. Controllers\4.EZMotionR\Lib\ePARAMETER.cs" />
+    <Compile Include="MotionController\1. Controllers\4.EZMotionR\Lib\EziMotion.cs" />
+    <Compile Include="MotionController\1. Controllers\4.EZMotionR\Lib\ServoReturnCode.cs" />
+    <Compile Include="MotionController\1. Controllers\4.EZMotionR\Lib\sStatusFlag.cs" />
+    <Compile Include="MotionController\1. Controllers\cControllerBase.cs" />
+    <Compile Include="MotionController\1. Controllers\1.TestController\cTestController.cs" />
+    <Compile Include="MotionController\1. Controllers\UVW_STAGE\cUVWStageX.cs" />
+    <Compile Include="MotionController\1. Controllers\UVW_STAGE\cUVWStageAxis.cs" />
+    <Compile Include="MotionController\1. Controllers\UVW_STAGE\cUVWStageController.cs" />
+    <Compile Include="MotionController\2. Axes\Axis\sAxisSignalStatus.cs" />
+    <Compile Include="MotionController\cFrmControllerSetting.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MotionController\cFrmControllerSetting.Designer.cs">
+      <DependentUpon>cFrmControllerSetting.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MotionController\_DataDefined\cControllerData.cs" />
+    <Compile Include="MotionController\_DataDefined\cSpeedData.cs" />
+    <Compile Include="MotionController\_DataDefined\cAxisDatas.cs" />
+    <Compile Include="MotionController\2. Axes\Axis\sAxisSafetyUsing.cs" />
+    <Compile Include="MotionController\2. Axes\Axis\sAxisStatus.cs" />
+    <Compile Include="MotionController\__Defined\cMotionControlerException.cs" />
+    <Compile Include="MotionController\__Defined\eControllerType.cs" />
+    <Compile Include="MotionController\__Defined\eDefaultAixsAlarm.cs" />
+    <Compile Include="MotionController\__Defined\EventHandler\EmergencyEventHandler.cs" />
+    <Compile Include="MotionController\__Defined\EventHandler\ExceptionEventHandler.cs" />
+    <Compile Include="MotionController\2. Axes\IAxes.cs" />
+    <Compile Include="MotionController\2. Axes\Axis\IAxis.cs" />
+    <Compile Include="MotionController\1. Controllers\IController.cs" />
+    <Compile Include="MotionController\cMotion.cs" />
+    <Compile Include="MotionController\2. Axes\cAxes.cs" />
+    <Compile Include="MotionController\2. Axes\Axis\cBaseAxis.cs" />
+    <Compile Include="MotionController\__Defined\EventHandler\LogMessageEventHandler.cs" />
+    <Compile Include="MotionController\__Defined\EventHandler\MessageEventHandler.cs" />
+    <Compile Include="MotionController\__Defined\sSoftwareLimit.cs" />
+    <Compile Include="MotionController\__Defined\EventHandler\AxisMoveHandler.cs" />
+    <Compile Include="SignalController\DataStruct\cInSignalData.cs" />
+    <Compile Include="SignalController\cSignal.cs" />
+    <Compile Include="SignalController\DataStruct\cInVirtual.cs" />
+    <Compile Include="SignalController\DataStruct\cOutSignalData.cs" />
+    <Compile Include="SignalController\cSignalGroup.cs" />
+    <Compile Include="SignalController\DataStruct\cOutVirtual.cs" />
+    <Compile Include="SignalController\eBoardType.cs" />
+    <Compile Include="SignalController\ExceptionEventHandler.cs" />
+    <Compile Include="SignalController\DataStruct\ISignal.cs" />
+    <Compile Include="SignalController\DataStruct\ISignalBoard.cs" />
+    <Compile Include="SignalController\SignalControllerClass\3. DeviceNet\cDeviceNetCifx.cs" />
+    <Compile Include="SignalController\SignalControllerClass\Attributes\cAddressAttribute.cs" />
+    <Compile Include="SignalController\SignalControllerClass\Attributes\cXYDefineAttribute.cs" />
+    <Compile Include="SignalController\SignalControllerClass\2. EZ\cEzIO.cs" />
+    <Compile Include="SignalController\SignalControllerClass\Defined\eXYType.cs" />
+    <Compile Include="SignalController\SignalControllerClass\1. AjinDio\cAjinDIO.cs" />
+    <Compile Include="SignalController\SignalControllerClass\cSignalBoardBase.cs" />
+    <Compile Include="SignalController\SignalControllerClass\3. DeviceNet\cDeviceNetx.cs" />
+    <Compile Include="SignalController\SignalControllerClass\3. DeviceNet\cDeviceNet.cs" />
+    <Compile Include="SignalController\SignalControllerClass\cDummySignal.cs" />
+    <Compile Include="SignalController\SignalControllerClass\4. Melsec\cMelsecIF.cs" />
+    <Compile Include="SignalController\DataStruct\sLink.cs" />
+    <Compile Include="SignalController\StateChangeEventHandler.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="MotionController\cFrmControllerSetting.resx">
+      <DependentUpon>cFrmControllerSetting.cs</DependentUpon>
+    </EmbeddedResource>
+  </ItemGroup>
+  <ItemGroup />
+  <ItemGroup>
+    <ProjectReference Include="..\Drv.Control\Drv.Control.csproj">
+      <Project>{94941A4F-68BA-4814-9F4A-0BDF9D55B20C}</Project>
+      <Name>Drv.Control</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>
